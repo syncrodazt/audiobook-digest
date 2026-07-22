@@ -1,0 +1,16 @@
+# Secrets — NEVER commit auth cookies
+storage_state.json
+.notebooklm/
+
+# User-provided inputs (add locally; provide your own)
+summary.md
+prompt.txt
+
+# Generated audio
+output/*.mp3
+
+# Python / misc
+__pycache__/
+*.pyc
+.venv/
+venv/
